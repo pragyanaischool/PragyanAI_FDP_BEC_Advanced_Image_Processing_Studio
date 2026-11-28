@@ -27,11 +27,11 @@ from image_processing import (
 
 st.set_page_config(
     page_title="PragyanAI Advanced Image Processing Studio",
-    page_icon="🖼️",
+    page_icon="",
     layout="wide"
 )
 
-st.title("🖼️ PragyanAI Advanced Image Processing Studio")
+st.title(" PragyanAI Advanced Image Processing Studio")
 
 st.markdown("""
 **Advanced Digital Image Processing & Computer Vision Lab**
@@ -105,7 +105,7 @@ def make_binary_mask(mask_image, target_size):
 # 3. SIDEBAR NAVIGATION
 # ============================================================
 
-st.sidebar.title("⚙️ Processing Lab")
+st.sidebar.title(" Processing Lab")
 
 category = st.sidebar.selectbox(
     "Select Category",
@@ -1436,7 +1436,7 @@ if extra_result is not None:
 
 st.divider()
 
-st.subheader("📊 Processing Information")
+st.subheader(" Processing Information")
 
 col1, col2, col3, col4 = st.columns(4)
 
@@ -1470,7 +1470,7 @@ st.write("Selected Operation:", operation)
 
 st.divider()
 
-st.subheader("⬇️ Download Processed Image")
+st.subheader(" Download Processed Image")
 
 download_format = st.selectbox(
     "Select Download Format",
